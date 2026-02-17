@@ -1,0 +1,14 @@
+C:\Users\dell\Desktop\#\Details Data\bin\Debug\net10.0\Details Data.exe
+C:\Users\dell\Desktop\#\Details Data\bin\Debug\net10.0\Details Data.deps.json
+C:\Users\dell\Desktop\#\Details Data\bin\Debug\net10.0\Details Data.runtimeconfig.json
+C:\Users\dell\Desktop\#\Details Data\bin\Debug\net10.0\Details Data.dll
+C:\Users\dell\Desktop\#\Details Data\bin\Debug\net10.0\Details Data.pdb
+C:\Users\dell\Desktop\#\Details Data\obj\Debug\net10.0\Details Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\Desktop\#\Details Data\obj\Debug\net10.0\Details Data.AssemblyInfoInputs.cache
+C:\Users\dell\Desktop\#\Details Data\obj\Debug\net10.0\Details Data.AssemblyInfo.cs
+C:\Users\dell\Desktop\#\Details Data\obj\Debug\net10.0\Details Data.csproj.CoreCompileInputs.cache
+C:\Users\dell\Desktop\#\Details Data\obj\Debug\net10.0\Details Data.dll
+C:\Users\dell\Desktop\#\Details Data\obj\Debug\net10.0\refint\Details Data.dll
+C:\Users\dell\Desktop\#\Details Data\obj\Debug\net10.0\Details Data.pdb
+C:\Users\dell\Desktop\#\Details Data\obj\Debug\net10.0\Details Data.genruntimeconfig.cache
+C:\Users\dell\Desktop\#\Details Data\obj\Debug\net10.0\ref\Details Data.dll

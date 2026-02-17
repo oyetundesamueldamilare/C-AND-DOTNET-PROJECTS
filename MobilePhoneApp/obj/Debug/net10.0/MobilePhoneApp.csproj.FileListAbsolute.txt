@@ -1,0 +1,14 @@
+C:\Users\dell\Desktop\#\MobilePhoneApp\bin\Debug\net10.0\MobilePhoneApp.exe
+C:\Users\dell\Desktop\#\MobilePhoneApp\bin\Debug\net10.0\MobilePhoneApp.deps.json
+C:\Users\dell\Desktop\#\MobilePhoneApp\bin\Debug\net10.0\MobilePhoneApp.runtimeconfig.json
+C:\Users\dell\Desktop\#\MobilePhoneApp\bin\Debug\net10.0\MobilePhoneApp.dll
+C:\Users\dell\Desktop\#\MobilePhoneApp\bin\Debug\net10.0\MobilePhoneApp.pdb
+C:\Users\dell\Desktop\#\MobilePhoneApp\obj\Debug\net10.0\MobilePhoneApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\Desktop\#\MobilePhoneApp\obj\Debug\net10.0\MobilePhoneApp.AssemblyInfoInputs.cache
+C:\Users\dell\Desktop\#\MobilePhoneApp\obj\Debug\net10.0\MobilePhoneApp.AssemblyInfo.cs
+C:\Users\dell\Desktop\#\MobilePhoneApp\obj\Debug\net10.0\MobilePhoneApp.csproj.CoreCompileInputs.cache
+C:\Users\dell\Desktop\#\MobilePhoneApp\obj\Debug\net10.0\MobilePhoneApp.dll
+C:\Users\dell\Desktop\#\MobilePhoneApp\obj\Debug\net10.0\refint\MobilePhoneApp.dll
+C:\Users\dell\Desktop\#\MobilePhoneApp\obj\Debug\net10.0\MobilePhoneApp.pdb
+C:\Users\dell\Desktop\#\MobilePhoneApp\obj\Debug\net10.0\MobilePhoneApp.genruntimeconfig.cache
+C:\Users\dell\Desktop\#\MobilePhoneApp\obj\Debug\net10.0\ref\MobilePhoneApp.dll
